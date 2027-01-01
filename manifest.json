@@ -1,7 +1,7 @@
 {
   "name": "MANMIN 사업성",
   "short_name": "사업성",
-  "description": "익산 · 전주 · 군산 · 김제 · 완주 · 논산 조례로 근린생활 · 업무 · 다가구 · 다세대 매스 3안(최대 규모 · 사업성 · 쾌적)을 만들고 주차 · 조경 · 일조와 총사업비 · 손익분기 · 수익률을 비교 | ARCHITECT KIM MANMIN",
+  "description": "전북 14개 시 · 군과 논산시 조례로 근린생활 · 업무 · 다가구 · 다세대 매스 3안(최대 규모 · 사업성 · 쾌적)을 만들고 주차 · 조경 · 일조와 총사업비 · 손익분기 · 수익률을 비교 | ARCHITECT KIM MANMIN",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
